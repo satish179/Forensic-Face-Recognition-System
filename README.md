@@ -155,10 +155,6 @@ Security & privacy
 - This project stores images and embeddings locally. Do not run this on public-facing hosts without proper access controls.
 - Remove or encrypt sensitive data before sharing the repository.
 
-License
--------
-- (Add your preferred license here)
-
 Contact / Next steps
 --------------------
 - Want an admin UI to rebuild the component DB from the web UI? I can add a button that triggers the build script in the background.
